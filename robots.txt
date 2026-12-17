@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /app/
+
+Sitemap: https://doyzfin.github.io/shipnext-kit-demo/sitemap.xml

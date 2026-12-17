@@ -1,0 +1,28 @@
+3:"$Sreact.fragment"
+4:"/shipnext-kit-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/shipnext-kit-demo/_next/static/chunks/32qnhcqd4oo23.js"
+c:"/shipnext-kit-demo/_next/static/chunks/0br0vzi981con.js"
+d:I[81262,["$4","$b","$c"],"AuthForm"]
+e:I[97367,["$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$4"],"$14"]
+16:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"sn-grid-bg","children":["$","div",null,{"className":"mx-auto grid max-w-[1200px] grid-cols-[minmax(0,1fr)] gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-center lg:py-20","children":[["$","div",null,{"className":"min-w-0","children":[["$","p",null,{"className":"sn-label","children":"Account"}],["$","h1",null,{"className":"mt-3 text-[2rem] leading-[1.1] font-bold tracking-[-0.02em] sm:text-[2.75rem]","children":"Sign in to your console."}],["$","p",null,{"className":"mt-4 max-w-md text-muted","children":"Your monitors, API keys and usage in one place. New here? Switch to Create account; the free plan needs no card."}]]}],["$","$Ld",null,{"initial":"signin","guide":"This form only validates in the browser. Implement the AuthAdapter in src/lib/adapters/auth.ts with your provider (Auth.js, Clerk, Supabase, Lucia or your own API), then call it from onSubmit in AuthForm.tsx."}]]}]}],[["$","script","script-0",{"src":"/shipnext-kit-demo/_next/static/chunks/0br0vzi981con.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+2:[["children",{"s":"signin","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(marketing)","c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f8fb","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a101d","media":"(prefers-color-scheme: dark)"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sign in | PulseGrid"}],["$","meta","1",{"name":"description","content":"Sign in or create an account. UI demo with client-side validation."}],["$","meta","2",{"name":"application-name","content":"PulseGrid"}],["$","link","3",{"rel":"canonical","href":"https://doyzfin.github.io/shipnext-kit-demo/signin/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","5",{"property":"og:title","content":"Sign in | PulseGrid"}],["$","meta","6",{"property":"og:description","content":"Sign in or create an account. UI demo with client-side validation."}],["$","meta","7",{"property":"og:url","content":"https://doyzfin.github.io/shipnext-kit-demo/signin/"}],["$","meta","8",{"property":"og:site_name","content":"PulseGrid"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Sign in | PulseGrid"}],["$","meta","13",{"name":"twitter:description","content":"Sign in or create an account. UI demo with client-side validation."}],["$","link","14",{"rel":"icon","href":"/shipnext-kit-demo/icon.svg?icon.0nuifgotaesk4.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"kIV25cX9RVT6fq-xNV9a7"}
+10:null
+18:true
+9:300
+9:C
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"

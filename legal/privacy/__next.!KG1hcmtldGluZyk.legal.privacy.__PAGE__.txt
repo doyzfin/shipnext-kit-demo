@@ -1,0 +1,30 @@
+3:"$Sreact.fragment"
+4:"/shipnext-kit-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/shipnext-kit-demo/_next/static/chunks/32qnhcqd4oo23.js"
+e:"/shipnext-kit-demo/_next/static/chunks/1sap5d-csta8t.js"
+f:I[78993,["$4","$d","$e"],"CopyEmail"]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","div",null,{"className":"border-b border-line","children":["$","div",null,{"className":"mx-auto max-w-[1200px] px-4 pt-12 pb-10 sm:px-6 sm:pt-16","children":[["$","p",null,{"className":"sn-label","children":"Legal / updated December 17, 2026"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-[2rem] leading-[1.1] font-bold tracking-[-0.02em] sm:text-[2.75rem]","children":"Privacy policy"}],["$","p",null,{"className":"mt-4 max-w-2xl text-[17px] leading-relaxed text-muted","children":"This page explains what personal data the PulseGrid product collects, why, and what you can ask us to do with it."}]]}]}],["$","div",null,{"className":"mx-auto max-w-[1200px] px-4 py-12 sm:px-6","children":["$","div",null,{"className":"sn-prose","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Template notice:"}]," this is starter copy for a software product or service. Have it reviewed for your own product, data flows and ","your jurisdiction"," before you publish."]}],["$","h2",null,{"children":"What we collect"}],["$","ul",null,{"children":[["$","li",null,{"children":"Account data you give us: name, email address and password hash."}],["$","li",null,{"children":"Usage data the service needs to work: monitored endpoints, check results and request counts per API key."}],["$","li",null,{"children":"Billing data handled by our payment processor. We never store full card numbers."}]]}],["$","h2",null,{"children":"Why we use it"}],["$","p",null,{"children":"To run the service you signed up for, send alerts you configured, bill your plan and answer support requests. We do not sell personal data."}],["$","h2",null,{"children":"How long we keep it"}],["$","p",null,{"children":"Account data stays while your account is open. Check results are kept for the retention window of your plan. You can ask us to delete your account at any time."}],["$","h2",null,{"children":"Your rights"}],["$","p",null,{"children":"You can ask for a copy of your data, a correction, or deletion. We answer within 30 days."}],["$","h2",null,{"children":"Contact"}],["$","div",null,{"className":"mt-3","children":["$","$Lf",null,{"email":"alfin.for.work97@gmail.com"}]}],["$","p",null,{"children":"Replies within 24 hours on business days."}]]}]}]],[["$","script","script-0",{"src":"/shipnext-kit-demo/_next/static/chunks/1sap5d-csta8t.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":"privacy","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"legal","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(marketing)","c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f8fb","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a101d","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy policy | PulseGrid"}],["$","meta","1",{"name":"description","content":"How PulseGrid handles personal data."}],["$","meta","2",{"name":"application-name","content":"PulseGrid"}],["$","link","3",{"rel":"canonical","href":"https://doyzfin.github.io/shipnext-kit-demo/legal/privacy/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","5",{"property":"og:title","content":"Privacy policy | PulseGrid"}],["$","meta","6",{"property":"og:description","content":"How PulseGrid handles personal data."}],["$","meta","7",{"property":"og:url","content":"https://doyzfin.github.io/shipnext-kit-demo/legal/privacy/"}],["$","meta","8",{"property":"og:site_name","content":"PulseGrid"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Privacy policy | PulseGrid"}],["$","meta","13",{"name":"twitter:description","content":"How PulseGrid handles personal data."}],["$","link","14",{"rel":"icon","href":"/shipnext-kit-demo/icon.svg?icon.0nuifgotaesk4.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"kIV25cX9RVT6fq-xNV9a7"}
+12:null
+1a:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"
